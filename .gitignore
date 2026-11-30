@@ -1,0 +1,14 @@
+# Build & dependency artifacts
+build/
+cmake-build-*/
+_deps/
+
+# macOS & IDE metadata
+.DS_Store
+*.user
+*.xcodeproj/
+*.xcworkspace/
+.vscode/
+.idea/
+*.dSYM/
+*.log
